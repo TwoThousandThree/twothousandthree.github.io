@@ -1,0 +1,268 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #cccccc; /* crema */
+    color: #0a2540;
+}
+
+/* HEADER */
+header {
+    background: #011530;
+    color: #cccccc;
+    padding: 50px;
+}
+
+/* CONTENEDOR DEL TÍTULO */
+.title {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+/* MENÚ */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.title {
+    margin-bottom: 0px;
+}
+
+nav {
+    margin-top: 60px;
+}
+
+/* LOGO */
+.logo img {
+    width: 120px;
+    display: block;
+    margin: 50 auto;
+    transform: translateX(100px); /* mueve fino */
+}
+/* MENU */
+nav a {
+    margin-left: 150px;
+    text-decoration: none;
+    color: #ece7e7;
+    font-weight: 600;
+    transition: 0.03s;
+}
+
+nav a:hover {
+    color: #050f94; /* azul claro */
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(119, 128, 138, 0.7), rgba(10,37,64,0.7)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    color:  #ece7e7;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+    gap: 25px;
+    padding: 50px;
+    
+}
+
+/* TARJETA PRODUCTO */
+.producto {
+    background:   #ece7e7;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(34, 3, 3, 0.05);
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGEN PRODUCTO */
+.producto img {
+    width: 60%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+.producto h3 {
+    margin: 10px 0;
+}
+
+.producto p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BOTON */
+button {
+    background: #0a2540;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #042772;
+}
+
+/* QR */
+.qr {
+    text-align: center;
+    padding: 50px;
+}
+
+.qr img {
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+
+.nosotros p {
+    margin-bottom: 40px;  /* espacio entre textos */
+    line-height: 1.20;     /* hace el texto más legible */
+}
+.nosotros {
+    max-width: 800px;   /* limita el ancho */
+    margin: 0 auto;     /* centra el bloque */
+    padding: 20px;      /* espacio interno */
+}
+.nosotros {
+    text-align: left;
+}
+
+
+/* IMAGEN GRANDE */
+.seccion-img {
+    position: relative;
+}
+
+.seccion-img img {
+    width: 50%;
+    height: 700px;
+    object-fit: cover;
+}
+
+/* TEXTO SOBRE IMAGEN */
+.seccion-img .texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    color: white;
+    text-align: center;
+}
+.catalogo-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columnas */
+
+}
+ .catalogo-doble img {background: linear-gradient(rgba(119, 128, 138, 0.7), rgba(10,37,64,0.7))}
+
+ .catalogo-doble img {
+    width: 100%;
+    height: 800px; /* mismo tamaño */
+    object-fit: cover;
+}
+.catalogo-doble {
+    margin-bottom: 40px; /* espacio entre secciones */
+}
+.texto-seccion {
+    text-align: center;
+    margin: 40px 0; /* espacio arriba y abajo */
+}
+
+.texto-seccion h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.texto-seccion p {
+    color: gray;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+.catalogo-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: row; /* 👈 horizontal */
+        justify-content: left;
+        flex-wrap: wrap; /* 👈 para que baje si no entra */
+        gap: 10px;
+    }
+}
+@media (max-width: 768px) {
+    .catalogo-doble {
+        grid-template-columns: 1fr 1fr; /* 👈 2 imágenes */
+    }
+}
+.catalogo-doble img {
+    height: 500px;
+}
+@media (max-width: 768px) {
+    nav {
+        display: flex !important;
+        flex-direction: left !important; /* 👈 FORZAR horizontal */
+        justify-content: row;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
+nav {
+    display:flex;
+    justify-content: left;
+    gap: 30px;
+}
